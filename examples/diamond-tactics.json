@@ -1,0 +1,70 @@
+{
+  "monday": "2024-05-13",
+  "weeks": 8,
+  "teams": [
+    {
+      "name": "Speed control",
+      "lineup": [
+        {"id":677594,"slot":"UTIL"},
+        {"id":677951,"slot":"UTIL"},
+        {"id":543037,"slot":"SP"}
+      ]
+    },
+    {
+      "name": "Speed build",
+      "lineup": [
+        {"id":677594,"slot":"UTIL","trait":"speed","items":["track-spikes"]},
+        {"id":677951,"slot":"UTIL","trait":"speed"},
+        {"id":543037,"slot":"SP"}
+      ]
+    },
+    {
+      "name": "Power control",
+      "lineup": [
+        {"id":592450,"slot":"UTIL"},
+        {"id":624413,"slot":"UTIL"},
+        {"id":669373,"slot":"SP"}
+      ]
+    },
+    {
+      "name": "Power build",
+      "lineup": [
+        {"id":592450,"slot":"UTIL","trait":"power","items":["heavy-lumber"]},
+        {"id":624413,"slot":"UTIL","trait":"power"},
+        {"id":669373,"slot":"SP"}
+      ]
+    },
+    {
+      "name": "Strikeouts control",
+      "lineup": [
+        {"id":660271,"slot":"UTIL"},
+        {"id":665489,"slot":"UTIL"},
+        {"id":694973,"slot":"SP"}
+      ]
+    },
+    {
+      "name": "Strikeouts build",
+      "lineup": [
+        {"id":660271,"slot":"UTIL"},
+        {"id":665489,"slot":"UTIL"},
+        {"id":694973,"slot":"SP","items":["flamethrower"]}
+      ]
+    },
+    {
+      "name": "Stars control",
+      "lineup": [
+        {"id":605141,"slot":"UTIL"},
+        {"id":596019,"slot":"UTIL"},
+        {"id":669203,"slot":"SP"}
+      ]
+    },
+    {
+      "name": "Stars build",
+      "lineup": [
+        {"id":605141,"slot":"UTIL","stars":2},
+        {"id":596019,"slot":"UTIL"},
+        {"id":669203,"slot":"SP"}
+      ]
+    }
+  ]
+}
