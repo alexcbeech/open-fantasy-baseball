@@ -45,6 +45,19 @@ describe("Diamond Tactics historical replay", () => {
     expect(standings.find(t => t.name === "Pitcher")).toMatchObject({ points: 10.3, base: 6.7 });
   });
 
+  it("reports a lost win when a speed item discounts a home run", () => {
+    const { standings } = replay({ ...setup, teams: [
+      { name: "Spikes", lineup: [{ id: 1, slot: "OF", items: ["track-spikes"] }] },
+      ...teams.slice(1),
+    ] }, [
+      { ...game, stats: { HR: 1 } },
+      { ...game, id: 8, stats: { SB: 2 } },
+    ]);
+    expect(standings.find(t => t.name === "Spikes")).toMatchObject({
+      base: 10.4, points: 7.4, bonus: -3, losses: 1, worsened: 1, improved: 0,
+    });
+  });
+
   it("rejects malformed scenarios and duplicate lines", () => {
     expect(() => replay({ ...setup, monday: "2024-05-14" }, [])).toThrow(/Monday/);
     expect(() => replay({ ...setup, teams: teams.slice(1) }, [])).toThrow();
