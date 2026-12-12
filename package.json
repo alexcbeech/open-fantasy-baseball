@@ -68,13 +68,13 @@
     "@better-auth/oauth-provider": "1.7.7",
     "@react-email/render": "2.2.0",
     "eslint": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     },
     "@eslint/config-array": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     },
     "eslint-plugin-import": {
       "minimatch": "$minimatch"
